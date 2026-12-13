@@ -1,0 +1,13 @@
+# Synced upstream EasyEDA skills (restored via scripts/sync-upstream.sh)
+vendor/
+
+# Caches, dependencies, and temporary scratch outputs
+.cache/
+node_modules/
+tmp/
+
+# OS & editor junk
+.DS_Store
+*.swp
+*.swo
+*~

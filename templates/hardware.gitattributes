@@ -1,0 +1,17 @@
+# EasyEDA Pro / JLCEDA Pro (.eprj3) folder-project Git attributes
+# Merge this block into each hardware repository's root .gitattributes.
+#
+# - linguist-generated=true : keeps generated EDA record streams collapsed in GitHub PR diffs
+# - text eol=lf             : normalizes line endings consistently across macOS / Linux / Windows
+# - -merge                  : prevents blind 3-way text auto-merge from silently corrupting
+#                             schematic/PCB geometry or net bindings on concurrent branch edits
+
+*.eprj3 linguist-generated=true text eol=lf -merge
+*.esch2 linguist-generated=true text eol=lf -merge
+*.epcb2 linguist-generated=true text eol=lf -merge
+*.epan2 linguist-generated=true text eol=lf -merge
+*.esym  linguist-generated=true text eol=lf -merge
+*.efoo  linguist-generated=true text eol=lf -merge
+*.ecfg  linguist-generated=true text eol=lf -merge
+*.evar  linguist-generated=true text eol=lf -merge
+*.enet  linguist-generated=true text eol=lf

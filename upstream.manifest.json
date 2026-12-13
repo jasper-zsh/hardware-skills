@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14",
+  "skills": [
+    {
+      "name": "easyeda-cli",
+      "repo": "https://github.com/easyeda/easyeda-cli-skill.git",
+      "branch": "main",
+      "commit": "0bbcd31e0903db6b4ca2db35129d8a68fea27bb0",
+      "subpath": ".",
+      "installCmd": null,
+      "expectedDependencies": [],
+      "executableFiles": [
+        "scripts/detect-easyeda-cli.sh"
+      ],
+      "requiredFiles": [
+        "SKILL.md",
+        "scripts/detect-easyeda-cli.sh"
+      ],
+      "notes": "Official EasyEDA/JLCEDA Pro desktop CLI workflow skill; zero npm dependencies."
+    },
+    {
+      "name": "easyeda-schematic-review",
+      "repo": "https://github.com/easyeda/easyeda-schematic-review-skill.git",
+      "branch": "main",
+      "commit": "9158d0ee061f625abb6438081d93ace17ceb7297",
+      "subpath": ".",
+      "installCmd": null,
+      "expectedDependencies": [],
+      "executableFiles": [],
+      "requiredFiles": [
+        "SKILL.md",
+        "scripts/review.mjs"
+      ],
+      "notes": "Official read-only schematic review skill (.enet / CLI / Bridge); zero third-party npm dependencies (Node 18+)."
+    },
+    {
+      "name": "easyeda-api",
+      "repo": "https://github.com/easyeda/easyeda-api-skill.git",
+      "branch": "main",
+      "commit": "ea284cae493470591cff6fa8b4887b3f14cc8d76",
+      "subpath": ".",
+      "installCmd": "npm ci --omit=dev --ignore-scripts",
+      "expectedDependencies": [
+        "ws"
+      ],
+      "executableFiles": [],
+      "requiredFiles": [
+        "SKILL.md",
+        "package.json",
+        "scripts/bridge-server.mjs"
+      ],
+      "notes": "Official EasyEDA Pro API reference and WebSocket bridge server; requires ws production dependency."
+    },
+    {
+      "name": "easyeda-eprj3",
+      "repo": "https://github.com/easyeda/easyeda-eprj3-skill.git",
+      "branch": "main",
+      "commit": "acb1ed3a8c25cd4365cff95198885e46902b054d",
+      "subpath": ".",
+      "installCmd": null,
+      "expectedDependencies": [],
+      "executableFiles": [],
+      "requiredFiles": [
+        "SKILL.md",
+        "package.json",
+        "scripts/build.js",
+        "scripts/eda.js",
+        "scripts/validate.js"
+      ],
+      "notes": "Official .eprj3 project authoring, incremental editing, and validation skill; zero npm dependencies (Node 18+)."
+    },
+    {
+      "name": "easyeda-format",
+      "repo": "https://github.com/easyeda/easyeda-format-skill.git",
+      "branch": "main",
+      "commit": "dd668f5ba5148365c89df0b45d5afc5e60ce8404",
+      "subpath": "skill_zh-cn",
+      "installCmd": "npm ci --omit=dev --ignore-scripts",
+      "expectedDependencies": [
+        "ajv",
+        "ajv-formats"
+      ],
+      "executableFiles": [],
+      "requiredFiles": [
+        "SKILL.md",
+        "package.json",
+        "validate.js",
+        "validate-source.js"
+      ],
+      "notes": "Official EasyEDA source format specification and validators (Simplified Chinese single-language subpath skill_zh-cn/); requires ajv and ajv-formats."
+    }
+  ]
+}
